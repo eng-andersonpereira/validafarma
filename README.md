@@ -1,56 +1,47 @@
-# Welcome to your Expo app 👋
+# ValidaFarma
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+App Android para equipes de farmácia controlarem a validade dos produtos e receberem alertas antes que eles vençam.
 
-## Get started
+## O problema
 
-1. Install dependencies
+Minha esposa trabalha como Gerente Farmaceutica e esta com um problema para acompanhar a validade dos produtos , ja que ela não te acesso ao programa que tem o controle de todo estoque e portanto vive se passando na validade.
 
-   ```bash
-   npm install
-   ```
+## Como funciona
 
-2. Start the app
+1. O funcionário lê o código de barras do produto com a câmera.
+2. Tira uma foto da data de validade, e o app lê a data automaticamente (OCR).
+3. Confirma com um toque e o lote fica salvo para toda a equipe.
+4. Todo dia o app avisa por notificação quais produtos estão perto de vencer (90, 60 e 30 dias).
 
-   ```bash
-   npx expo start
-   ```
+## Tecnologias
 
-In the output, you'll find options to open the app in a
+- React Native + Expo (TypeScript, Expo Router)
+- Supabase (PostgreSQL, autenticação, Row Level Security)
+- Google ML Kit (leitura de texto no celular)
+- Expo Notifications
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Status do projeto
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+🚧 Em desenvolvimento
 
-## Get a fresh project
+- [x] Documentação de requisitos e arquitetura
+- [x] Projeto Expo configurado
+- [ ] Login e cadastro da loja
+- [ ] Cadastro de produtos com código de barras
+- [ ] Leitura da validade por foto
+- [ ] Alertas diários e baixa de lotes
+- [ ] Piloto em uma farmácia real
 
-When you're ready, run:
+## Como rodar localmente
 
 ```bash
-npm run reset-project
+git clone https://github.com/eng-andersonpereira/validafarma.git
+cd validafarma
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Autor
 
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Anderson Pereira, estudante de Engenharia de Software
+[LinkedIn]https://www.linkedin.com/in/anderson-pereira-09280257/ · [GitHub](https://github.com/eng-andersonpereira/validafarma)
