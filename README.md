@@ -4,7 +4,9 @@ App Android para equipes de farmácia controlarem a validade dos produtos e rece
 
 ## O problema
 
-Minha esposa trabalha como Gerente Farmaceutica e esta com um problema para acompanhar a validade dos produtos , ja que ela não te acesso ao programa que tem o controle de todo estoque e portanto vive se passando na validade.
+Em uma farmácia, produtos próximos do vencimento se perdem no meio do estoque. Ninguém percebe a tempo de vender, colocar em promoção ou trocar com o distribuidor, e o produto vence na prateleira, gerando prejuízo.
+
+A ideia surgiu de uma necessidade real: minha esposa é gerente de farmácia e não tem acesso ao controle de validade do sistema de gestão da loja.
 
 ## Como funciona
 
@@ -44,4 +46,4 @@ npx expo start
 ## Autor
 
 Anderson Pereira, estudante de Engenharia de Software
-[LinkedIn]https://www.linkedin.com/in/anderson-pereira-09280257/ · [GitHub](https://github.com/eng-andersonpereira/validafarma)
+[LinkedIn](https://www.linkedin.com/in/anderson-pereira-09280257/) · [GitHub](https://github.com/eng-andersonpereira/validafarma)
